@@ -24,6 +24,7 @@ email = "mailto:changyuanshengzhen@icloud.com"
 github = "https://github.com/namashin"
 linkedin = "https://www.linkedin.com/in/namashin/"
 resume = "/materials/NagaharaIkuma_Resume.pdf"
+certifications_title = "Certifications"
 
 # == Introduce (EN) with four fields ==
 [[languages.en.params.introduce]]
@@ -202,6 +203,10 @@ level = "Professional working proficiency"
 name = "Chinese"
 level = "Professional working proficiency (HSK6 220/300)"
 
+# == Certifications (EN) ==
+[[languages.en.params.certifications]]
+name = "Chinese Proficiency Test (HSK) - Level 6"
+result = "220/300"
 
 ################################################################################
 # Japanese
@@ -220,6 +225,7 @@ email = "mailto:changyuanshengzhen@icloud.com"
 github = "https://github.com/namashin"
 linkedin = "https://www.linkedin.com/in/namashin/"
 resume = "/materials/NagaharaIkuma_Resume.pdf"
+certifications_title = "資格"
 
 # == Introduce (JA) with four fields ==
 [[languages.ja.params.introduce]]
@@ -387,6 +393,10 @@ level = "ビジネスレベル"
 name = "中国語"
 level = "ビジネスレベル (HSK6 220/300)"
 
+# == Certifications (JA) ==
+[[languages.ja.params.certifications]]
+name = "漢語水平考試（HSK）6級"
+result = "220/300点"
 
 ################################################################################
 # Chinese
@@ -405,6 +415,7 @@ email = "mailto:changyuanshengzhen@icloud.com"
 github = "https://github.com/namashin"
 linkedin = "https://www.linkedin.com/in/namashin/"
 resume = "/materials/NagaharaIkuma_Resume.pdf"
+certifications_title = "资格证书"
 
 # == Introduce (ZH) with four fields ==
 [[languages.zh.params.introduce]]
@@ -578,6 +589,10 @@ level = "商务会话"
 name = "中文"
 level = "商务会话 (HSK6级 220/300)"
 
+# == Certifications (ZH) ==
+[[languages.zh.params.certifications]]
+name = "汉语水平考试（HSK）六级"
+result = "220/300分"
 
 ###############################################################################
 # Filipino (Tagalog)
@@ -596,6 +611,7 @@ email = "mailto:changyuanshengzhen@icloud.com"
 github = "https://github.com/namashin"
 linkedin = "https://www.linkedin.com/in/namashin/"
 resume = "/materials/NagaharaIkuma_Resume.pdf"
+certifications_title = "Mga Sertipikasyon"
 
 # == Introduce (FIL) with four fields ==
 [[languages.fil.params.introduce]]
@@ -779,6 +795,10 @@ level = "Mataas na Kahusayan"
 name = "Tsino (Chinese)"
 level = "Mataas na Kahusayan (HSK6 220/300)"
 
+# == Certifications (FIL) ==
+[[languages.fil.params.certifications]]
+name = "Chinese Proficiency Test (HSK) - Level 6"
+result = "220/300"
 
 ###############################################################################
 # Thai
@@ -797,6 +817,7 @@ email = "mailto:changyuanshengzhen@icloud.com"
 github = "https://github.com/namashin"
 linkedin = "https://www.linkedin.com/in/namashin/"
 resume = "/materials/NagaharaIkuma_Resume.pdf"
+certifications_title = "ใบรับรองและคุณวุฒิ"
 
 # == Introduce (TH) with four fields ==
 [[languages.th.params.introduce]]
@@ -986,3 +1007,8 @@ level = "คล่องแคล่ว"
 [[languages.th.params.spoken_languages]]
 name = "ภาษาจีน"
 level = "คล่องแคล่ว (HSK6 220/300)"
+
+# == Certifications (TH) ==
+[[languages.th.params.certifications]]
+name = "การสอบวัดระดับภาษาจีน (HSK) ระดับ 6"
+result = "220/300"

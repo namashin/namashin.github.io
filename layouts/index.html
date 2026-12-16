@@ -194,4 +194,23 @@
   {{ end }}
 </section>
 
+<!-- CERTIFICATIONSセクション -->
+{{ with .Site.Params.certifications }}
+<section id="certifications" class="section">
+  <h2>{{ $.Site.Params.certifications_title }}</h2>
+
+  {{ range . }}
+  <div class="experience-row">
+    <div class="experience-left">
+      <p><strong>{{ .name }}</strong></p>
+    </div>
+
+    <div class="experience-right">
+      <p>{{ .result }}</p>
+    </div>
+  </div>
+  {{ end }}
+</section>
+{{ end }}
+
 {{ end }}
