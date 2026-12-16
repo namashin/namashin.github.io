@@ -201,7 +201,7 @@ level = "Professional working proficiency"
 
 [[languages.en.params.spoken_languages]]
 name = "Chinese"
-level = "Professional working proficiency (HSK6 220/300)"
+level = "Professional working proficiency"
 
 # == Certifications (EN) ==
 [[languages.en.params.certifications]]
@@ -391,7 +391,7 @@ level = "ビジネスレベル"
 
 [[languages.ja.params.spoken_languages]]
 name = "中国語"
-level = "ビジネスレベル (HSK6 220/300)"
+level = "ビジネスレベル"
 
 # == Certifications (JA) ==
 [[languages.ja.params.certifications]]
@@ -587,7 +587,7 @@ level = "商务会话"
 
 [[languages.zh.params.spoken_languages]]
 name = "中文"
-level = "商务会话 (HSK6级 220/300)"
+level = "商务会话"
 
 # == Certifications (ZH) ==
 [[languages.zh.params.certifications]]
@@ -793,7 +793,7 @@ level = "Mataas na Kahusayan"
 
 [[languages.fil.params.spoken_languages]]
 name = "Tsino (Chinese)"
-level = "Mataas na Kahusayan (HSK6 220/300)"
+level = "Mataas na Kahusayan"
 
 # == Certifications (FIL) ==
 [[languages.fil.params.certifications]]
@@ -1006,7 +1006,7 @@ level = "คล่องแคล่ว"
 
 [[languages.th.params.spoken_languages]]
 name = "ภาษาจีน"
-level = "คล่องแคล่ว (HSK6 220/300)"
+level = "คล่องแคล่ว"
 
 # == Certifications (TH) ==
 [[languages.th.params.certifications]]
